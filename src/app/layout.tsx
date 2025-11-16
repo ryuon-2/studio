@@ -5,8 +5,8 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: 'Natural Bites',
-  description: 'Premium natural nuts delivered to your door.',
+  title: 'Dinos Natural',
+  description: 'Frutos secos naturales de primera calidad entregados en tu puerta.',
 };
 
 export default function RootLayout({
@@ -15,7 +15,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="!scroll-smooth">
+    <html lang="es" className="!scroll-smooth">
       <head>
       </head>
       <body className="font-body antialiased">

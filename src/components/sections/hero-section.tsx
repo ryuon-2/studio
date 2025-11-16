@@ -20,13 +20,13 @@ export function HeroSection() {
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white p-4">
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
-          Nature's Finest, Delivered to You.
+          Lo Mejor de la Naturaleza, en tu Puerta.
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-primary-foreground/90">
-          Discover the pure taste of premium, all-natural nuts, sourced for quality and freshness.
+          Descubre el sabor puro de frutos secos premium y totalmente naturales, seleccionados por su calidad y frescura.
         </p>
         <Button size="lg" className="mt-8" asChild>
-          <a href="#products">Shop Our Collection</a>
+          <a href="#products">Compra Nuestra Colección</a>
         </Button>
       </div>
     </section>

@@ -22,9 +22,9 @@ export function Testimonials() {
     <section className="py-16 sm:py-24 bg-secondary text-secondary-foreground">
        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">What Our Customers Say</h2>
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Lo que Dicen Nuestros Clientes</h2>
           <p className="mt-4 text-lg text-secondary-foreground/80">
-            We take pride in the quality of our products and the happiness of our customers.
+            Nos enorgullece la calidad de nuestros productos y la felicidad de nuestros clientes.
           </p>
         </div>
 

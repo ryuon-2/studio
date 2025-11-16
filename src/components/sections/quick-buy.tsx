@@ -25,14 +25,14 @@ function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
 export function QuickBuy() {
   const [selectedProduct, setSelectedProduct] = useState(products[0].id);
   const [quantity, setQuantity] = useState(1);
-  const phoneNumber = '1234567890'; // Replace with your WhatsApp number
+  const phoneNumber = '51987654321'; // Número de WhatsApp para Perú
 
   const handleOrder = () => {
     const product = products.find(p => p.id === selectedProduct);
     if (!product) return;
 
     const message = encodeURIComponent(
-      `Hi! I'd like to order ${quantity} of ${product.name}.`
+      `¡Hola! Me gustaría pedir ${quantity} de ${product.name}.`
     );
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
   };
@@ -41,17 +41,17 @@ export function QuickBuy() {
     <section id="quick-buy" className="py-16 sm:py-24">
       <Card className="max-w-2xl mx-auto">
         <CardHeader>
-          <CardTitle className="text-3xl">Quick Buy</CardTitle>
+          <CardTitle className="text-3xl">Compra Rápida</CardTitle>
           <CardDescription>
-            Ready to order? Select your product and quantity, then send us a message on WhatsApp.
+            ¿Listo para ordenar? Selecciona tu producto y cantidad, luego envíanos un mensaje por WhatsApp.
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6">
           <div className="space-y-2">
-            <Label htmlFor="product-select">Product</Label>
+            <Label htmlFor="product-select">Producto</Label>
             <Select value={selectedProduct} onValueChange={setSelectedProduct}>
               <SelectTrigger id="product-select">
-                <SelectValue placeholder="Select a product" />
+                <SelectValue placeholder="Selecciona un producto" />
               </SelectTrigger>
               <SelectContent>
                 {products.map((product) => (
@@ -61,7 +61,7 @@ export function QuickBuy() {
             </Select>
           </div>
           <div className="space-y-2">
-            <Label htmlFor="quantity">Quantity</Label>
+            <Label htmlFor="quantity">Cantidad</Label>
             <Input 
               id="quantity" 
               type="number" 
@@ -72,7 +72,7 @@ export function QuickBuy() {
           </div>
           <Button className="w-full" size="lg" onClick={handleOrder}>
             <WhatsAppIcon className="w-5 h-5 mr-2" />
-            Order on WhatsApp
+            Pedir por WhatsApp
           </Button>
         </CardContent>
       </Card>

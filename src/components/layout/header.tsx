@@ -14,13 +14,13 @@ export function Header() {
         <Logo />
         <nav className="hidden items-center gap-2 md:flex">
           <Button variant="ghost" asChild>
-            <a href="#products">Products</a>
+            <a href="#products">Productos</a>
           </Button>
           <Button variant="ghost" asChild>
-            <a href="#contact">Contact</a>
+            <a href="#contact">Contacto</a>
           </Button>
           <Button asChild>
-            <a href="#quick-buy">Order Now</a>
+            <a href="#quick-buy">Pedir Ahora</a>
           </Button>
         </nav>
         <div className="md:hidden">
@@ -28,7 +28,7 @@ export function Header() {
             <SheetTrigger asChild>
               <Button variant="outline" size="icon">
                 <Menu className="h-4 w-4" />
-                <span className="sr-only">Open menu</span>
+                <span className="sr-only">Abrir menú</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
@@ -36,13 +36,13 @@ export function Header() {
                  <Logo />
                  <nav className="flex flex-col items-start gap-4">
                     <Button variant="link" asChild className="text-lg">
-                      <a href="#products">Products</a>
+                      <a href="#products">Productos</a>
                     </Button>
                     <Button variant="link" asChild className="text-lg">
-                      <a href="#contact">Contact</a>
+                      <a href="#contact">Contacto</a>
                     </Button>
                     <Button asChild className="w-full">
-                      <a href="#quick-buy">Order Now</a>
+                      <a href="#quick-buy">Pedir Ahora</a>
                     </Button>
                   </nav>
               </div>

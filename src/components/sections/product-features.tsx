@@ -5,17 +5,17 @@ const features = [
   {
     icon: <Leaf className="h-8 w-8 text-primary" />,
     title: '100% Natural',
-    description: 'No additives, no preservatives. Just pure, wholesome goodness straight from nature.',
+    description: 'Sin aditivos ni conservantes. Solo pura y sana bondad directamente de la naturaleza.',
   },
   {
     icon: <Award className="h-8 w-8 text-primary" />,
-    title: 'Premium Quality',
-    description: 'We carefully select the finest nuts to ensure superior taste, texture, and freshness.',
+    title: 'Calidad Premium',
+    description: 'Seleccionamos cuidadosamente los mejores frutos secos para garantizar un sabor, textura y frescura superiores.',
   },
   {
     icon: <HeartPulse className="h-8 w-8 text-primary" />,
-    title: 'Nutritional Benefits',
-    description: 'Packed with essential nutrients, our nuts are a delicious way to boost your health.',
+    title: 'Beneficios Nutricionales',
+    description: 'Repletos de nutrientes esenciales, nuestros frutos secos son una forma deliciosa de mejorar tu salud.',
   },
 ];
 
@@ -23,9 +23,9 @@ export function ProductFeatures() {
   return (
     <section className="py-16 sm:py-24">
       <div className="mx-auto max-w-2xl text-center">
-        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Why Choose Natural Bites?</h2>
+        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">¿Por qué elegir Dinos Natural?</h2>
         <p className="mt-4 text-lg text-muted-foreground">
-          Experience the difference that true quality and natural ingredients make.
+          Experimenta la diferencia que marcan la verdadera calidad y los ingredientes naturales.
         </p>
       </div>
       <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">

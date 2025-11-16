@@ -11,7 +11,7 @@ export function Footer() {
           <div className="flex flex-col items-center gap-4 md:items-start">
             <Logo />
             <p className="max-w-xs text-center text-sm md:text-left">
-              Providing the finest natural nuts with premium quality and exceptional taste.
+              Ofreciendo los mejores frutos secos naturales con calidad premium y un sabor excepcional.
             </p>
           </div>
           <div className="flex flex-col items-center gap-4 md:items-end">
@@ -27,13 +27,13 @@ export function Footer() {
               </a>
             </div>
             <div className="text-center text-sm md:text-right">
-              <p>contact@naturalbites.com</p>
-              <p>+1 (234) 567-890</p>
+              <p>contacto@dinosnatural.com</p>
+              <p>+51 987 654 321</p>
             </div>
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-4 text-center text-sm">
-          <p>&copy; {currentYear} Natural Bites. All rights reserved.</p>
+          <p>&copy; {currentYear} Dinos Natural. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>
